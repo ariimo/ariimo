@@ -10,10 +10,10 @@
 
 ## Programs
 
-**Naver BoostCamp**  
+**[Naver BoostCamp](https://boostcamp.connect.or.kr/)**  
 *Full-Stack Development · Jun 2025 – Feb 2026*
 
-**Kakao Tech Campus**  
+**[Kakao Tech Campus](https://www.kakaotechcampus.com/user/index.do)**  
 *Backend Development · Mar 2024 – Nov 2024*
 
 ## Projects
