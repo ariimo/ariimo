@@ -1,4 +1,30 @@
-## Hi there 👋
+# Arim Mo (Ari) 🌿
+
+## Work Experience
+
+**Software Engineering Intern** — [Parsonex](https://www.parsonex.com/)  
+*Denver, CO · Mar 2026 – Jul 2026*
+
+**Backend Engineer** — [NovaLink](https://www.novalink.co.kr/)  
+*Gwangju, South Korea · Sep 2025 – Dec 2025*
+
+## Programs
+
+**Naver BoostCamp**  
+*Full-Stack Development · Jun 2025 – Feb 2026*
+
+**Kakao Tech Campus**  
+*Backend Development · Mar 2024 – Nov 2024*
+
+## Projects
+
+**[Locus](https://github.com/ariimo/web06-locus)**  
+*Place-based journaling service*  
+`Infra · Web Backend Development`
+
+**[Would You In](https://github.com/ariimo/Would-you-in)**  
+*Cultural curation & local event reservation service*  
+`Backend Development`
 
 <!--
 **ariimo/ariimo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +40,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
